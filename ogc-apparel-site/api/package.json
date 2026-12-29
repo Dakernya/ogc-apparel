@@ -1,0 +1,3 @@
+{ "name": "ogc-orders-api", "version": "1.0.0", "main": "src/functions/*.js",
+  "engines": { "node": ">=20" },
+  "dependencies": { "@azure/functions": "^4.5.0", "nodemailer": "^7.0.0", "pdfkit": "^0.17.0" } }

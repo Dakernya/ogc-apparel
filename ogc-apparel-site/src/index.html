@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OGC apparel orders</title>
+<link href="https://fonts.googleapis.com/css2?family=Graduate&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>OGC apparel orders</h1></header>
+<main>
+  <form id="start">
+    <h2>Start with your number</h2>
+    <label>Phone number<input id="phone" type="tel" autocomplete="tel" required></label>
+    <label>Full name<input id="name" autocomplete="name" maxlength="60" required></label>
+    <button>See the shirts</button>
+  </form>
+
+  <form id="shop" hidden>
+    <p>Pick a size, fill in your custom info, then add the item. Add it again for a second one. Numbers are up to 2 digits.</p>
+    <div id="products"></div>
+
+    <section id="summary">
+      <h2>Your order</h2>
+      <ul id="cart"></ul>
+      <p class="total">Total: <span id="total">$0</span></p>
+      <p>Send your total on CashApp to <a href="https://cash.app/$3dudques" target="_blank" rel="noopener">$3dudques</a>.</p>
+      <label>Your $cashtag (helps us match payment)<input id="cashtag" maxlength="30"></label>
+      <label class="check"><input id="checked" type="checkbox" required> I double-checked my sizes and custom info.</label>
+      <label class="check"><input id="paid" type="checkbox" required> I submitted my payment to $3dudques on CashApp.</label>
+      <input id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p id="error" role="alert"></p>
+      <button id="send">Submit order</button>
+    </section>
+  </form>
+
+  <section id="done" hidden>
+    <h2>Order submitted</h2>
+    <p id="receipt"></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
