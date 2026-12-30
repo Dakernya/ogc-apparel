@@ -45,7 +45,7 @@ function makePdf(o) {
       doc.moveDown();
     });
     doc.fontSize(16).text(`Total: $${o.total}`).moveDown()
-      .fontSize(11).text('Buyer checked the box saying payment was sent to $3dudques. Verify it in CashApp.');
+      .fontSize(11).text('Buyer checked the box saying payment was sent to $UDques. Verify it in CashApp.');
     doc.end();
   });
 }
