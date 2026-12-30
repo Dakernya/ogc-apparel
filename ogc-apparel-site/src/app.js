@@ -42,7 +42,7 @@ function addProduct(item) {
   };
   $('products').append(el('article', {},
     el('img', { src: `images/${item.id}.jpg`, alt: `${item.title}, front and back`, loading: 'lazy' }),
-    el('div', {}, el('h3', { textContent: item.title }), el('p', { textContent: `$${item.price}. ${item.fixed}` }),
+    el('div', {}, el('h3', { textContent: item.title }), el('p', { className: 'price', textContent: `$${item.price}` }), el('p', { textContent: item.fixed }),
       el('label', {}, 'Size', size),
       ...item.fields.map((f, i) => el('label', {}, f.label, inputs[i])), button, note)));
 }
